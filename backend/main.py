@@ -67,6 +67,8 @@ app.include_router(dashboard.router)
 app.include_router(notifications.router)
 
 @app.get("/")
+@app.get("/api")
+@app.get("/api/health")
 def root():
     return {
         "system": "AutoStock",

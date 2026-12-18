@@ -1,11 +1,13 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "cd frontend && npm install && npm run build",
+  "framework": null,
+  "installCommand": "cd frontend && npm install --include=dev",
+  "buildCommand": "cd frontend && npm run build",
   "outputDirectory": "frontend/dist",
   "functions": {
     "api/index.py": {
-      "maxDuration": 30,
-      "includeFiles": "backend/**"
+      "includeFiles": "backend/**",
+      "excludeFiles": "{backend/__pycache__/**,backend/**/__pycache__/**,backend/.venv/**,backend/requirements.txt,**/*.pyc}"
     }
   },
   "rewrites": [
@@ -26,7 +28,7 @@
       "destination": "/api/index.py"
     },
     {
-      "source": "/(.*)",
+      "source": "/((?!api/|docs|redoc|openapi\\.json).*)",
       "destination": "/index.html"
     }
   ]

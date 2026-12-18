@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+reportlab
+openpyxl
+python-jose
+python-multipart
+psycopg2-binary

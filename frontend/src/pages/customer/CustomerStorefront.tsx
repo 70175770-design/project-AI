@@ -467,14 +467,14 @@ export const CustomerStorefront: React.FC<CustomerStorefrontProps> = ({
                         {prod.product_name}
                       </h4>
                       <p className="text-[11px] text-cw-secondary mt-1">
-                        {prod.brand?.name || "Genuine"} • {prod.category?.name || "Auto Part"}
+                        {prod.brand_name || "Genuine"} • {prod.category_name || "Auto Part"}
                       </p>
                     </div>
 
                     {/* Condition & Location Specs */}
                     <div className="p-2 rounded-lg bg-cw-bg/50 border border-cw-border/40 text-[10px] font-mono text-cw-muted flex items-center justify-between">
                       <span>Condition: {prod.product_condition}</span>
-                      <span>Warranty: {prod.warranty_months} mo</span>
+                      <span>Warranty: {prod.warranty || "Standard"}</span>
                     </div>
                   </div>
 
@@ -831,7 +831,7 @@ export const CustomerStorefront: React.FC<CustomerStorefrontProps> = ({
               <div className="p-3 rounded-xl bg-cw-surface border border-cw-border/60">
                 <span className="text-cw-muted block text-[10px]">CATEGORY LEVEL</span>
                 <span className="font-semibold text-cw-primary">
-                  {selectedProduct.category?.name || "Auto Parts"}
+                  {selectedProduct.category_name || "Auto Parts"}
                 </span>
               </div>
               <div className="p-3 rounded-xl bg-cw-surface border border-cw-border/60">
@@ -841,7 +841,7 @@ export const CustomerStorefront: React.FC<CustomerStorefrontProps> = ({
               <div className="p-3 rounded-xl bg-cw-surface border border-cw-border/60">
                 <span className="text-cw-muted block text-[10px]">WARRANTY</span>
                 <span className="font-semibold text-cw-primary">
-                  {selectedProduct.warranty_months} Months Full Replacement
+                  {selectedProduct.warranty || "Standard Manufacturer Warranty"}
                 </span>
               </div>
             </div>
