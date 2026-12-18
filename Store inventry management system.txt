@@ -1,0 +1,489 @@
+# PROJECT NAME
+AutoStock AI – Smart Car Accessories & Auto Parts Inventory Management System
+
+## ROLE
+Act as a senior software engineer, full-stack developer, database architect, UI/UX designer, and AI/ML engineer.
+
+Build a complete, professional, responsive, AI-powered automotive inventory management web application.
+
+The system is designed for a real car accessories and auto parts shop.
+
+IMPORTANT: Do not build a simple demo dashboard. Build a functional application with a connected database, working backend, real inventory operations, and actual machine learning features.
+
+# 1. TECHNOLOGY STACK
+
+Frontend:
+- React.js
+- TypeScript
+- Tailwind CSS
+- Lucide React
+- Recharts
+
+Backend:
+- Python
+- FastAPI
+- SQLAlchemy
+- REST APIs
+
+Database:
+- SQLite for development
+- PostgreSQL-compatible architecture
+
+AI:
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Linear Regression
+- K-Means Clustering
+- Anomaly Detection
+
+Other:
+- JWT Authentication
+- PDF Reports
+- Excel Export
+- Barcode and QR code support
+
+# 2. UI/UX DESIGN
+
+Create a modern automotive SaaS dashboard.
+
+Design:
+- Dark navy background.
+- Blue and cyan accents.
+- Professional automotive theme.
+- Sidebar navigation.
+- Modern dashboard cards.
+- Smooth animations.
+- Interactive charts.
+- Responsive mobile layout.
+- Professional data tables.
+- Search and filter functionality.
+
+Application name: AutoStock AI.
+
+# 3. PRODUCT CATEGORY HIERARCHY
+
+Create a complete automotive product category system.
+
+LEVEL 1: Small Accessories
+- Seat Covers
+- Floor Mats
+- Phone Holders
+- USB Chargers
+- Car Perfumes
+- Microfiber Cloths
+- Steering Covers
+- Dashboard Accessories
+
+LEVEL 2: Medium Accessories
+- LED Lights
+- Fog Lights
+- Horns
+- Speakers
+- Amplifiers
+- Wipers
+- Car Alarms
+- Door Visors
+
+LEVEL 3: Mechanical Parts
+- Brake Pads
+- Brake Discs
+- Spark Plugs
+- Oil Filters
+- Air Filters
+- Fuel Pumps
+- Shock Absorbers
+- Radiators
+- Belts
+- Water Pumps
+
+LEVEL 4: Major Automotive Parts
+- Engine Assembly
+- Gearbox
+- Alternator
+- Starter Motor
+- Steering Rack
+- Suspension Assembly
+- Bumpers
+- Doors
+- Bonnet
+
+LEVEL 5: Premium Accessories
+- Android Multimedia Systems
+- GPS Trackers
+- 360 Degree Cameras
+- Alloy Wheels
+- Turbochargers
+- Performance Exhausts
+- Advanced LED Systems
+
+Allow administrators to create custom categories and subcategories.
+
+# 4. PRODUCT MANAGEMENT
+
+Create a complete product management system.
+
+Each product must contain:
+- Product ID
+- Product Name
+- Category
+- Subcategory
+- Product Image
+- Brand
+- Part Number
+- OEM Number
+- Purchase Price
+- Selling Price
+- Available Quantity
+- Minimum Stock
+- Maximum Stock
+- Supplier
+- Warehouse Location
+- Warranty
+- Product Condition
+- Expiry Date where applicable
+- Barcode
+- Date Added
+
+Features:
+- Add product
+- Edit product
+- Delete product
+- View product details
+- Search products
+- Filter by category
+- Filter by brand
+- Sort by price
+- Sort by stock quantity
+
+# 5. VEHICLE COMPATIBILITY
+
+Create a separate vehicle compatibility module.
+
+Support:
+- Toyota
+- Honda
+- Suzuki
+- Hyundai
+- Kia
+- Nissan
+- Mitsubishi
+- BMW
+- Mercedes-Benz
+- Audi
+- Other brands
+
+Vehicle information:
+- Car Brand
+- Model
+- Manufacturing Year
+- Engine Capacity
+- Engine Type
+- Transmission
+
+Each automotive product should support multiple compatible vehicles.
+
+Example:
+Toyota Corolla 2020:
+- Brake Pads
+- Oil Filter
+- Air Filter
+- Spark Plugs
+- LED Headlights
+
+Add a vehicle search feature where users select:
+1. Car Brand
+2. Car Model
+3. Manufacturing Year
+4. Engine Variant
+
+Display compatible products from the database.
+
+Never assume compatibility without verified product information.
+
+# 6. INVENTORY MANAGEMENT
+
+Implement:
+- Real-time stock tracking
+- Stock in
+- Stock out
+- Stock adjustments
+- Stock movement history
+- Low stock alerts
+- Out of stock alerts
+- Reorder level
+- Product expiry alerts
+- Warehouse shelf management
+
+Automatically update quantities when products are purchased or sold.
+
+Maintain a complete stock transaction history.
+
+# 7. SALES AND POS SYSTEM
+
+Build a professional Point of Sale system.
+
+Features:
+- Search products
+- Scan barcode
+- Add products to cart
+- Select quantity
+- Calculate subtotal
+- Apply discounts
+- Calculate tax if configured
+- Calculate final amount
+- Select payment method
+- Generate invoice
+- Print invoice
+- Save customer information
+
+Support:
+- Cash
+- Card
+- Bank transfer
+- Other configured payment methods
+
+Automatically deduct sold quantities from inventory.
+
+Calculate gross profit using the actual product cost.
+
+# 8. SUPPLIER MANAGEMENT
+
+Create supplier management.
+
+Fields:
+- Supplier ID
+- Supplier Name
+- Company
+- Phone
+- Email
+- Address
+- Supplied Categories
+- Products
+- Payment Terms
+
+Features:
+- Add suppliers
+- Edit suppliers
+- Delete suppliers
+- Supplier purchase history
+- Supplier performance
+
+# 9. PURCHASE MANAGEMENT
+
+Implement:
+- Create purchase orders
+- Select supplier
+- Add automotive products
+- Set purchase quantities
+- Record purchase prices
+- Receive purchased products
+- Update inventory
+- Track pending purchases
+- Purchase history
+
+# 10. AI DEMAND FORECASTING
+
+This is one of the most important parts of the project.
+
+Implement actual machine learning using historical sales data.
+
+AI functionality:
+
+A. Linear Regression:
+Predict product demand for:
+- Next 7 days
+- Next 15 days
+- Next 30 days
+
+B. K-Means Clustering:
+Classify products into:
+- Fast Moving
+- Medium Moving
+- Slow Moving
+
+C. Stock Prediction:
+Estimate how many days existing stock will last.
+
+D. Smart Restocking:
+Calculate suggested reorder quantities using:
+- Average daily demand
+- Supplier lead time
+- Safety stock
+- Current stock
+- Pending purchases
+
+E. Anomaly Detection:
+Identify unusual sales and inventory changes.
+
+Display predictions using interactive charts.
+
+Use real historical sales data when available. If sample data is used, clearly identify it as demonstration data.
+
+Do not present random numbers as genuine AI predictions.
+
+# 11. AI CHATBOT – AUTOSTOCK ASSISTANT
+
+Create an AI chatbot called AutoStock Assistant.
+
+It should answer inventory questions using real database information.
+
+Example questions:
+- Which products are low in stock?
+- Show all Toyota Corolla parts.
+- Which products are selling fastest?
+- How much is my inventory worth?
+- Which products should I reorder?
+- Predict next month's demand.
+- Show all brake system products.
+- Which products have zero sales?
+- What are today's total sales?
+- Which suppliers provide engine parts?
+
+Provide conversational responses and relevant product tables or charts.
+
+# 12. NOTIFICATION SYSTEM
+
+Create alerts for:
+- Low stock
+- Out of stock
+- Product expiry
+- Purchase order status
+- Unusual sales
+- Restocking recommendations
+
+Add notification history and read/unread status.
+
+# 13. DASHBOARD ANALYTICS
+
+Dashboard KPI cards:
+- Total Products
+- Total Inventory Quantity
+- Total Inventory Value
+- Today's Sales
+- Monthly Revenue
+- Gross Profit
+- Low Stock Items
+- Out of Stock Items
+
+Charts:
+- Monthly Sales
+- Category Distribution
+- Top Selling Products
+- Fast vs Slow Moving Products
+- Inventory Value
+- AI Demand Forecast
+
+# 14. CUSTOMER MANAGEMENT
+
+Create:
+- Customer registration
+- Customer name
+- Contact number
+- Address
+- Purchase history
+- Total purchases
+- Outstanding balance where applicable
+
+# 15. REPORTS
+
+Generate:
+- Inventory Report
+- Sales Report
+- Profit Report
+- Purchase Report
+- Supplier Report
+- Product Performance Report
+- AI Forecast Report
+- Low Stock Report
+
+Support PDF and Excel downloads.
+
+# 16. AUTHENTICATION AND SECURITY
+
+Implement:
+- Login
+- Registration
+- Admin role
+- Manager role
+- Staff role
+- Secure password hashing
+- JWT authentication
+- Protected routes
+- Role-based permissions
+- Input validation
+
+# 17. DATABASE TABLES
+
+Create relational database models:
+- Users
+- Roles
+- Products
+- Categories
+- Brands
+- Vehicles
+- Vehicle Models
+- Product Compatibility
+- Suppliers
+- Customers
+- Sales
+- Sale Items
+- Purchases
+- Purchase Items
+- Stock Movements
+- Notifications
+- Forecast Results
+
+Use proper foreign keys and relationships.
+
+# 18. DEVELOPMENT PROCESS
+
+Build the application in phases.
+
+Phase 1: Project structure and UI design.
+
+Phase 2: Database and backend APIs.
+
+Phase 3: Product and vehicle management.
+
+Phase 4: Inventory and stock tracking.
+
+Phase 5: Sales, POS and purchases.
+
+Phase 6: AI and machine learning modules.
+
+Phase 7: AI chatbot.
+
+Phase 8: Reports and analytics.
+
+Phase 9: Authentication and security.
+
+Phase 10: Testing and final deployment.
+
+After every phase:
+- Run the application.
+- Check errors.
+- Test functionality.
+- Fix issues before continuing.
+
+# 19. FINAL REQUIREMENTS
+
+The final application must:
+- Have a professional automotive dashboard.
+- Have functional navigation.
+- Have working forms and buttons.
+- Use a real database.
+- Support complete CRUD operations.
+- Automatically update stock after sales and purchases.
+- Have working vehicle compatibility search.
+- Have actual machine learning predictions.
+- Have a database-connected AI assistant.
+- Generate downloadable reports.
+- Include realistic automotive demonstration data.
+- Be fully responsive.
+- Include README documentation and setup instructions.
+
+Do not leave dummy buttons, empty pages, disconnected frontend components, or fake AI features.
+
+Deliver a complete, working AI-powered automotive inventory management system.

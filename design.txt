@@ -1,0 +1,123 @@
+AutoStock AI – UI/UX Theme Guidelines
+Design Reference: CarWhisperer – Fantik Studio (Dribbble)
+Reference Link:
+[https://dribbble.com/shots/27798376-car-dashboard-concept-carwhisperer](https://dribbble.com/shots/27798376-car-dashboard-concept-carwhisperer)
+1. Design Concept
+Create a premium, modern, professional automotive dashboard for an AI-powered Car Parts & Accessories Store Inventory Management System.
+The design should have:
+Modern dark theme
+Premium automotive appearance
+Clean and professional layout
+Smooth navigation
+Modern dashboard cards
+Minimal and elegant UI
+Responsive design for desktop, tablet and mobile
+2. Color Palette
+Use the following color palette throughout the application:
+Primary Background: #0B1319
+Secondary Text: #93A3AC
+Surface Background: #263846
+Elevated Surface: #324757
+Neutral Border: #575D63
+Muted Text: #737C86
+Primary Text: #DCE1E6
+Use consistent colors across all pages and components.
+3. Typography
+Use modern and readable fonts:
+Main Font: Inter
+Metrics Font: Space Grotesk
+Main Headings: Bold 700
+Section Headings: Semibold 600
+Body Text: Regular 400
+Labels: Medium 500
+4. Admin Dashboard
+Create a professional admin dashboard containing:
+Overview Dashboard
+Product Management
+Inventory Management
+Product Categories
+Supplier Management
+Purchase Management
+Sales Management
+Customer Management
+Order Management
+AI Intelligence
+Sales Analytics
+Reports
+Settings
+Dashboard Components
+Total Products
+Available Stock
+Low Stock Alerts
+Total Sales
+Total Revenue
+Recent Orders
+Sales Analytics Charts
+Inventory Statistics
+AI Recommendations
+5. AI Intelligence Features
+Create a dedicated AI Intelligence section with:
+AI Demand Forecasting
+Smart Low Stock Alerts
+Automatic Reorder Recommendations
+AI Product Recommendations
+Sales Prediction
+AI Customer Chatbot
+Inventory Trend Analysis
+AI features should use actual application data and real prediction logic rather than static or fake results.
+6. Customer Shopping Website
+Create a separate customer-facing interface with:
+Homepage
+Customer Registration and Login
+Search by Car Company, Model and Year
+Car Parts Categories
+Product Listings
+Product Details
+Shopping Cart
+Checkout
+Online Ordering
+Cash on Delivery
+Customer Profile
+Order History
+Order Tracking
+AI Shopping Assistant
+7. UI Components
+Use the following design elements:
+Premium sidebar navigation
+Modern top navigation bar
+Rounded dashboard cards
+Professional data tables
+Search and filter options
+Modern charts and graphs
+Notification system
+Clean forms and modals
+Consistent buttons and icons
+Smooth hover effects
+Responsive layouts
+8. Layout Guidelines
+Sidebar: Dark blue-grey background.
+Navbar: Clean and minimal.
+Main Dashboard: Organized content with proper spacing.
+Cards: Rounded corners with subtle borders.
+Charts: Dark-compatible colors.
+Buttons: Consistent accent colors.
+Tables: Clear headings and readable rows.
+AI Section: Distinct visual identity.
+Recommended card radius: 10–14px.
+Recommended card padding: 18–24px.
+9. Technical Requirements
+Preserve the existing React frontend architecture.
+Preserve existing FastAPI backend functionality.
+Do not break existing API integrations.
+Display actual backend data.
+Maintain responsive design.
+Reuse existing components wherever possible.
+Keep admin and customer interfaces separate.
+Implement loading, empty and error states.
+Maintain accessibility and readable contrast.
+Ensure AI features work with real data.
+10. Final Design Goal
+The final application should look like a premium automotive technology platform inspired by the CarWhisperer dashboard concept.
+The Admin Panel should focus on inventory management, business analytics and AI insights.
+The Customer Website should focus on easy product discovery, vehicle compatibility, online shopping and order tracking.
+Maintain consistent branding, colors, typography and design language across the entire AutoStock AI application.
