@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0B1319;
+  --surface-bg: #263846;
+  --elevated-surface: #324757;
+  --neutral-border: #575D63;
+  --text-primary: #DCE1E6;
+  --text-secondary: #93A3AC;
+  --text-muted: #737C86;
+  --accent-teal: #00D2B4;
+
+  /* Legacy mappings */
+  --dark-navy: #0B1319;
+  --steel-blue: #263846;
+  --teal-blue: #00D2B4;
+  --mint-green: #DCE1E6;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Automotive Scrollbar with Theme Colors */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface-bg);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--neutral-border);
+}
+
+/* CarWhisperer Modern Card & Glow Effect */
+.card-glow, .cw-card {
+  background-color: var(--surface-bg);
+  border: 1px solid rgba(87, 93, 99, 0.45);
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  transition: all 0.2s ease-in-out;
+}
+
+.card-glow:hover, .cw-card:hover {
+  border-color: rgba(0, 210, 180, 0.45);
+  box-shadow: 0 4px 20px -2px rgba(0, 210, 180, 0.12);
+}
+
+.cw-card-elevated {
+  background-color: var(--elevated-surface);
+  border: 1px solid rgba(87, 93, 99, 0.6);
+  border-radius: 12px;
+}
+
+/* Print styles for receipt and invoices */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-invoice, #printable-invoice * {
+    visibility: visible;
+  }
+  #printable-invoice {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: white !important;
+    color: black !important;
+  }
+}
